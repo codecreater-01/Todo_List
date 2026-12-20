@@ -5,10 +5,10 @@ jobs:
         runs-on: ubuntu-latest
         steps:
           - name: "Welcome"
-            run: echo"Welcome to the Todo list application"
+            run: echo "Welcome to the Todo list application"
   second-job:
         runs-on: ubuntu-latest
         steps:
           - name: "Bye"
-            run: echo"Bye,See you next time"           
+            run: echo "Bye,See you next time"           
         
